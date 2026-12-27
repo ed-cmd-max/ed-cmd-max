@@ -6,7 +6,7 @@
 
 Desarrollo de software · Aplicaciones móviles · APIs REST · Cloud Computing
 
-📍 Quito, Ecuador
+ Quito, Ecuador
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profesional-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/eduardo-céspedes/)
 [![Portafolio](https://img.shields.io/badge/Portafolio-Taewoong-087F8C?style=for-the-badge)](https://taewong.netlify.app/index.html)
